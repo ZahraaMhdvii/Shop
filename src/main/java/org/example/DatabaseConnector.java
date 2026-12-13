@@ -5,7 +5,7 @@ import java.sql.DriverManager;
 import java.sql.SQLException;
 
 public class DatabaseConnector {
-    private static String URL = "jdbc:mysql://localhost:3306/store";
+    private static String URL = "jdbc:mysql://localhost:3306/shop";
     private static String USER = "ZahraMhdvii";
     private static String PASS = "10071374@Zz";
 
